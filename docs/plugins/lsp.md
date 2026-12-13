@@ -5,6 +5,11 @@
 LSP keymaps are configured using the `keys` option in your server configuration.
 You can add global keymaps that apply to all LSP servers, or server-specific keymaps.
 
+You can place any of the following examples in `lua/plugins/lsp.lua`.
+If you create a new file for just that [plugin spec](/configuration/plugins),
+add `return` before the opening `{` so the first line reads `return {`.
+If the file already returns a list of plugin specs, add the example table to that list instead.
+
 ### Global LSP Keymaps
 
 Use the special `servers['*']` key to add keymaps for all LSP servers:
