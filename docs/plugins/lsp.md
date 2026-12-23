@@ -203,12 +203,40 @@ opts = function()
         },
       },
       stylua = { enabled = false },
+      emmylua_ls = {
+        enabled = lua_lsp == "emmylua_ls",
+        ---@type lspconfig.settings.emmylua_ls
+        settings = {
+          emmylua = {
+            codeLens = {
+              enable = true,
+            },
+            completion = {
+              callSnippet = true,
+            },
+            doc = {
+              privateName = { "_*" },
+            },
+            hint = {
+              enable = true,
+              localHint = false,
+              -- EmmyLua combines call-site names and declaration type hints.
+              paramHint = false,
+              indexHint = false,
+              overrideHint = false,
+              metaCallHint = false,
+            },
+          },
+        },
+      },
       lua_ls = {
+        enabled = lua_lsp == "lua_ls",
         -- mason = false, -- set to false if you don't want this server to be installed with mason
         -- Use this to add any additional keymaps
         -- for specific lsp servers
         -- ---@type LazyKeysSpec[]
         -- keys = {},
+        ---@type lspconfig.settings.lua_ls
         settings = {
           Lua = {
             workspace = {
@@ -372,12 +400,40 @@ end
           },
         },
         stylua = { enabled = false },
+        emmylua_ls = {
+          enabled = lua_lsp == "emmylua_ls",
+          ---@type lspconfig.settings.emmylua_ls
+          settings = {
+            emmylua = {
+              codeLens = {
+                enable = true,
+              },
+              completion = {
+                callSnippet = true,
+              },
+              doc = {
+                privateName = { "_*" },
+              },
+              hint = {
+                enable = true,
+                localHint = false,
+                -- EmmyLua combines call-site names and declaration type hints.
+                paramHint = false,
+                indexHint = false,
+                overrideHint = false,
+                metaCallHint = false,
+              },
+            },
+          },
+        },
         lua_ls = {
+          enabled = lua_lsp == "lua_ls",
           -- mason = false, -- set to false if you don't want this server to be installed with mason
           -- Use this to add any additional keymaps
           -- for specific lsp servers
           -- ---@type LazyKeysSpec[]
           -- keys = {},
+          ---@type lspconfig.settings.lua_ls
           settings = {
             Lua = {
               workspace = {
